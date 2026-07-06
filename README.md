@@ -15,14 +15,14 @@ Data Analyst / BI-analyst
 - Системы управления базами данных: ``MySQL``, ``PostgreSQL``
 - Средства визуализации данных: ``DataLens``, ``Matplotlib``, ``Seaborn``
 
-### Мои дашборды
+### Мои дашборды (DataLens)
 - 🩸 [DonorSearch](https://datalens.yandex/jb887i8qql484): исследование активности доноров и стратегий мотивации
 - ❤️ [АиФ Доброе сердце](https://datalens.yandex/vc3qc4yy817mf): ключевые бизнес-метрики 
 <!-- 📊[Вакансии аналитиков на hh.ru](https://datalens.yandex/f6hpdswl7igc0): май–июнь 2024 -->
 
 
-### Мои проекты 
-- Карта ДТП (Traffic_accident_map): исследование ДТП в Кировской и Московской областях 
+### Мои проекты (Pandas)
+- 🚙 Карта ДТП (Traffic_accident_map): исследование ДТП в Кировской и Московской областях 
 -
 -
 
