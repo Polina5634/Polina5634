@@ -22,7 +22,7 @@ Data Analyst / BI-analyst
 
 
 ### Мои проекты (Pandas)
-- 🚙 Карта ДТП (Traffic_accident_map): исследование ДТП в Кировской и Московской областях 
+- 🚙 [Карта ДТП (Traffic_accident_map)](https://github.com/Polina5634/Traffic_accident_map): исследование ДТП в Кировской и Московской областях 
 -
 -
 
