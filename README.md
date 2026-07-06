@@ -21,7 +21,7 @@ Data Analyst / BI-analyst
 <!-- 📊[Вакансии аналитиков на hh.ru](https://datalens.yandex/f6hpdswl7igc0): май–июнь 2024 -->
 
 
-### Мои проекты (Pandas)
+### Мои проекты (pandas, matplotlib, numpy)
 - 🚙 [Карта ДТП (Traffic_accident_map)](https://github.com/Polina5634/Traffic_accident_map): исследование ДТП в Кировской и Московской областях 
 -
 -
