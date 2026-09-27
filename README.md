@@ -17,7 +17,7 @@ Data Analyst / BI-analyst
 
 ### Мои дашборды (DataLens)
 - 🩸 [DonorSearch](https://datalens.yandex/jb887i8qql484): исследование активности доноров и стратегий мотивации
-- ❤️ [АиФ Доброе сердце](https://datalens.yandex/vc3qc4yy817mf): ключевые бизнес-метрики 
+- ❤️ [АиФ Доброе сердце](https://datalens.yandex/ilpxjen4u6jq1?_share_link=public): ключевые бизнес-метрики 
 <!-- 📊[Вакансии аналитиков на hh.ru](https://datalens.yandex/f6hpdswl7igc0): май–июнь 2024 -->
 
 
