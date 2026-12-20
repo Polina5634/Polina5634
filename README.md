@@ -22,7 +22,8 @@
   - SQL
     - [Исследование продуктовых метрик](#исследование-продуктовых-метрик)
   - Дашборды
-    - [Анализ продаж](#анализ-продаж)
+    - 🩸 [DonorSearch](https://datalens.yandex/jb887i8qql484): исследование активности доноров и стратегий мотивации
+    - ❤️ [АиФ Доброе сердце](https://datalens.yandex/ilpxjen4u6jq1?_share_link=public): ключевые бизнес-метрики 
 
 ### 🛠 Hard skills
 - Инструменты анализа данных: ``SQL``, ``Excel/Google Sheets``
@@ -31,8 +32,7 @@
 - Средства визуализации данных: ``DataLens``, ``Matplotlib``, ``Seaborn``
 
 ### Мои дашборды (DataLens)
-- 🩸 [DonorSearch](https://datalens.yandex/jb887i8qql484): исследование активности доноров и стратегий мотивации
-- ❤️ [АиФ Доброе сердце](https://datalens.yandex/ilpxjen4u6jq1?_share_link=public): ключевые бизнес-метрики 
+
 <!-- 📊[Вакансии аналитиков на hh.ru](https://datalens.yandex/f6hpdswl7igc0): май–июнь 2024 
 
 
